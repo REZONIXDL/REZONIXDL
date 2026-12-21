@@ -9,11 +9,21 @@ I'm a university student from Iran, building real projects and learning in publi
 ## 🚀 What I'm building
 
 ### [Anik](https://github.com/REZONIXDL/Anik) — Offline AI Product Photo Studio
-Android app in **Kotlin / Jetpack Compose** (v3.2.0) that turns phone photos into clean product shots:
+Android app in **Kotlin / Jetpack Compose** (v3.8.0) that turns phone photos into clean product shots:
 
-- On-device background removal with **U2NetP + LiteRT** — no photo leaves the phone
+- On-device background removal with three AI tiers — **Silueta** (default, 43 MB download), **ORMBG** (Ultra, 176 MB), **U2NetP** (bundled, always offline) — no photo leaves the phone
+- Engine picker, redesigned before/after compare, transparent PNG export, batch processing, story / portrait / square presets
 - Site theme engine: paste a website link and get its full brand theme (colors, gradients, WCAG contrast)
-- Classic + smart + touch-up engines, before/after compare, transparent PNG export, batch processing, story / portrait / square presets
+- Original "Ink-Teal studio" design, Persian typography (IranianSans) + Inter for Latin text
+
+### [REZONIX STORE](https://rezonixshop.mynameusrnr.workers.dev/#shop) — Cloudflare Worker Shop
+Online shop with card-to-card payments, cart, coupons, wallet, admin panel and a built-in AI guide — built on Cloudflare Workers + KV.
+
+### [Thunder Moon](https://thunder-moon.rezonixdl.workers.dev/#works) — Manhwa & Novel Library
+Client project: bilingual (FA/EN) manhwa and novel library with memberships and chapter sales, on Cloudflare Workers + D1 + KV.
+
+### LiteLLM — Self-Hosted AI Gateway
+My own AI gateway on **Docker + Postgres**: one address for Groq, Gemini and OpenRouter models, virtual API keys with budgets and rate limits, guardrails (incl. custom ones), MCP servers with per-key access control, and automatic fallback between models.
 
 ## 🛠️ Tech & tools
 
@@ -22,20 +32,24 @@ Android app in **Kotlin / Jetpack Compose** (v3.2.0) that turns phone photos int
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-- **Languages / frameworks:** Kotlin, Jetpack Compose, Android SDK
-- **AI & tools:** LiteRT / TFLite, Google AI Studio, Firebase, Cloudflare
+- **Languages / frameworks:** Kotlin, Jetpack Compose, Android SDK, JavaScript, PHP, MySQL
+- **AI & tools:** LiteRT / TFLite, LiteLLM, Docker, Postgres, Google AI Studio, Firebase, Cloudflare
 
 ## 📌 Currently
 
-- Building **Anik** and shipping it as my first public Android project
+- Shipping **Anik v3.8.0** as my first public Android project
+- Running a self-hosted **LiteLLM gateway** (Docker + Postgres) with virtual keys, guardrails and MCP
 - Posting **1 Persian reel a week** on Instagram about coding, AI, and cybersecurity
 - Open to freelance projects and collaborations
 
 ## 🔗 Connect
 
+- Website: [rezonix.wasmer.app](https://rezonix.wasmer.app/)
 - Instagram: [@rezonix.dl](https://www.instagram.com/rezonix.dl)
+- X: [@RZONIXDL](https://x.com/RZONIXDL)
 - GitHub: [@REZONIXDL](https://github.com/REZONIXDL)
 
 ---
