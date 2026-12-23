@@ -9,12 +9,12 @@ I'm a university student from Iran, building real projects and learning in publi
 ## 🚀 What I'm building
 
 ### [Anik](https://github.com/REZONIXDL/Anik) — Offline AI Product Photo Studio
-Android app in **Kotlin / Jetpack Compose** (v3.8.0) that turns phone photos into clean product shots:
+Android app in **Kotlin / Jetpack Compose** (v3.9.2) that turns phone photos into clean product shots:
 
-- On-device background removal with three AI tiers — **Silueta** (default, 43 MB download), **ORMBG** (Ultra, 176 MB), **U2NetP** (bundled, always offline) — no photo leaves the phone
+- On-device background removal with three AI tiers — **BiRefNet-Lite** (default, 163 MB download), **ORMBG** (Ultra, 176 MB), **U2NetP** (bundled, always offline) — no photo leaves the phone
 - Engine picker, redesigned before/after compare, transparent PNG export, batch processing, story / portrait / square presets
 - Site theme engine: paste a website link and get its full brand theme (colors, gradients, WCAG contrast)
-- Original "Ink-Teal studio" design, Persian typography (IranianSans) + Inter for Latin text
+- Studio redesign with a new monogram-A logo, quality enhancement (built-in classical + optional 5 MB Real-ESRGAN download) that sharpens without changing the image, PNG/JPG export + auto-save to gallery, minimal no-scroll home with a collapsible «بیشتر» settings button, Persian typography (IranianSans) + Inter for Latin text
 
 ### [REZONIX STORE](https://rezonixshop.mynameusrnr.workers.dev/#shop) — Cloudflare Worker Shop
 Online shop with card-to-card payments, cart, coupons, wallet, admin panel and a built-in AI guide — built on Cloudflare Workers + KV.
@@ -40,7 +40,7 @@ My own AI gateway on **Docker + Postgres**: one address for Groq, Gemini and Ope
 
 ## 📌 Currently
 
-- Shipping **Anik v3.8.0** as my first public Android project
+- Shipping **Anik v3.9.2** as my first public Android project
 - Running a self-hosted **LiteLLM gateway** (Docker + Postgres) with virtual keys, guardrails and MCP
 - Posting **1 Persian reel a week** on Instagram about coding, AI, and cybersecurity
 - Open to freelance projects and collaborations
